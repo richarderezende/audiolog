@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o AudioLog. para sugestões, dúvidas ou parcerias. Preencha nosso formulário de contato e fale conosco.">
+    <title>Contato | AudioLog.</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <a href="../index.html" class="logo">AudioLog.</a>
+        <nav class="navbar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="reviews.html" class="nav-link active">Reviews</a>
+                <a href="sobre.html" class="nav-link">Sobre</a>
+                <a href="contato.html" class="nav-link">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container">
+        <section class="contato-container">
+            <h1 class="titulo">Fale Conosco</h1>
+            <p class="descricao">Tem alguma sugestão de álbum, dúvida ou quer trocar uma ideia sobre música? Preencha o formulário abaixo.</p>
+
+            <form id="form-contato" class="form-contato">
+                <div class="grupo-input">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                    <span class="erro-msg" id="erro-nome">O nome é obrigatório.</span>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com">
+                    <span class="erro-msg" id="erro-email">Insira um e-mail válido.</span>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option value="">Selecione...</option>
+                        <option value="sugestao">Sugestão de Review</option>
+                        <option value="parceria">Parceria</option>
+                        <option value="duvida">Dúvida Geral</option>
+                    </select>
+                    <span class="erro-msg" id="erro-assunto">Por favor, selecione um assunto.</span>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                    <span class="erro-msg" id="erro-mensagem">A mensagem não pode estar vazia.</span>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                
+                <div class="sucesso-msg" id="msg-sucesso">Mensagem enviada com sucesso! Logo entraremos em contato.</div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 AudioLog. Todos os direitos reservados.</p>
+    </footer>
+    
+    <!-- Validação via JavaScript -->
+    <script src="../assets/js/script.js"></script>
+
+</body>
+</html>
